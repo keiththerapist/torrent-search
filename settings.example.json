@@ -1,0 +1,14 @@
+{
+  "use_proxy": true,
+  "proxy_kind": "SOCKS5",
+  "proxy": "127.0.0.1:1080",
+  "sources": {
+    "knaben": true,
+    "rutor": true,
+    "apibay": true,
+    "torrents-csv": true,
+    "yts": true,
+    "nyaa": true,
+    "archive": true
+  }
+}
